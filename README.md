@@ -40,8 +40,3 @@ Penyaringan *outlier* (`NDBI > 0,38` di zona `> 5 cm/tahun`) menghasilkan klaste
 | **5** | `Cluster 8` | **0,90 Ha** | 0,434 | `-6.9683, 107.6184` | Industri Pasawahan – Dayeuhkolot Timur |
 
 ---
-
-## 🚀 Cara Menjalankan Proyek
-1. Buka notebook `notebooks/south_bandung_subsidence_analysis.ipynb` di **Google Colab**.
-2. Jalankan autentikasi Google Earth Engine (`ee.Authenticate()`) dan masukkan **Google Cloud Project ID** Anda.
-3. Jalankan seluruh sel secara berurutan untuk mengekstrak raster multi-band, menghitung statistik distribusi NDBI, dan memvisualisasikan peta klaster interaktif.
